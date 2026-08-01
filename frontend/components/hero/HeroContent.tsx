@@ -21,8 +21,9 @@ export default function HeroContent() {
       </h1>
 
       <p className="mt-8 max-w-[560px] text-lg leading-8 text-gray-300 md:text-xl">
-        Mumarangi Snacks brings the authentic taste of Rwanda to Germany by preparing the traditional foods and snacks you know and love. From Amandazi, Sambusa, and Chapati to the most popular homemade dishes found across Rwanda, we prepare them fresh at your request using authentic recipes, quality ingredients, and genuine Rwandan hospitality. Whether you're craving a favorite from home or introducing friends to Rwanda's rich cuisine, we're here to make it for you.
-      </p>
+       Mumarangi is a Rwandan food brand dedicated to bringing the taste of Rwanda closer to people living in Germany and throughout Europe.
+Our goal is to preserve traditional Rwandan cuisine while making it simple and convenient for customers to discover, explore, and order their favorite meals.
+The website serves as the digital home of Mumarangi, allowing customers to browse the menu, learn about the business, and place orders directly through WhatsApp.</p>
 
       <HeroButtons />
 

@@ -87,7 +87,7 @@ export default function Footer() {
             href="mailto:info@mumarangisnacks.com"
             className="mt-2 block text-gray-400 transition hover:text-[#F4C21D]"
           >
-            info@mumarangisnacks.com
+            ntwaribertin5@gmail.com
           </a>
 
           <a

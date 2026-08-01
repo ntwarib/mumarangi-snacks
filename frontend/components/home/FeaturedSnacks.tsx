@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const snacks = [
   {
-    name: "Sambusa",
+    name: "Ibiraha",
     image: "/images/products/sambusa.png",
     description:
       "Golden crispy pastry filled with delicious seasoned ingredients.",
@@ -14,14 +14,14 @@ const snacks = [
     image: "/images/products/amandazi.png",
     description:
       "Soft, fluffy traditional Rwandan doughnuts made fresh every day.",
-    price: "From €0.59",
+    price: "From €0.90",
   },
   {
     name: "Chapati",
     image: "/images/products/chapati.png",
     description:
       "Fresh handmade flatbread prepared using authentic family recipes.",
-    price: "From €0.45",
+    price: "From €1.0",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function FeaturedSnacks() {
               <div className="p-8">
 
                 <p className="text-[#F4C21D]">
-                  ★★★★★
+                  ★★★
                 </p>
 
                 <h3 className="mt-3 text-3xl font-bold text-white">
