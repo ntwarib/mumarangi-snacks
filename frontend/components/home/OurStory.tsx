@@ -35,15 +35,12 @@ export default function OurStory() {
           </h2>
 
           <p className="mt-8 text-lg leading-9 text-gray-300">
-            Mumarangi Snacks was founded with one simple mission:
-            to bring the authentic taste of Rwanda to families and food lovers
-            across Germany.
+            Being far from home often means missing the meals that remind us of family, tradition, and cherished memories. 
+            Mumarangi was created to bring those familiar flavors closer to our community while sharing the richness of Rwandan cuisine with everyone
           </p>
 
           <p className="mt-6 text-lg leading-9 text-gray-400">
-            Every Sambusa, Amandazi and Chapati is prepared using
-            traditional recipes, quality ingredients and the same care
-            that has been shared through generations.
+            Through mumarangi.de, customers can easily explore our menu and order their favorite meals via WhatsApp, making it simple to enjoy a true taste of home wherever they are.
           </p>
 
           <Link
