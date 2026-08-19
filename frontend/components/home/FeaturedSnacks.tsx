@@ -7,21 +7,21 @@ const snacks = [
     image: "/images/products/sambusa.png",
     description:
       "Golden crispy pastry filled with delicious seasoned ingredients.",
-    price: "From €0.99",
+    price: "From €2.50",
   },
   {
     name: "Amandazi",
     image: "/images/products/amandazi.png",
     description:
       "Soft, fluffy traditional Rwandan doughnuts made fresh every day.",
-    price: "From €0.90",
+    price: "From €1.50",
   },
   {
     name: "Chapati",
     image: "/images/products/chapati.png",
     description:
       "Fresh handmade flatbread prepared using authentic family recipes.",
-    price: "From €1.0",
+    price: "From €2.00",
   },
 ];
 
